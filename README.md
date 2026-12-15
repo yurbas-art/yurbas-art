@@ -1,73 +1,20 @@
-<h1 align="center">Hi there, I'm Iurii 👋</h1>
+# Hi, I'm Iurii
 
-<p align="center">
-  🎓 Software Engineering Student | 💻 C & Python Developer | 🎤 Voice Assistant Enthusiast | 🎨 3D & Visual Creator
-</p>
+I'm a software engineering student. I build web applications and Python tools, and I lead a university team practicing automated software testing.
 
----
+## Featured projects
 
-### 🧠 About Me
+- **[QA-Work](https://github.com/yurbas-art/QA-Work)** — Team lead for a university QA project. Our team writes TypeScript end-to-end tests with Playwright, organizes test suites with Page Objects, and documents test cases and defects.
+- **[Project Planner](https://github.com/yurbas-art/project-planner)** — A full-stack Kanban board with drag-and-drop cards, priorities, and accounts. Built with React, Vite, Express, and MariaDB, with Docker Compose for local setup.
+- **[crypto-tui](https://github.com/yurbas-art/crypto-tui)** — A Python terminal app for experimenting with classical ciphers and frequency analysis. Built with Textual and covered by unit and integration tests using pytest.
+- **[Vmeste](https://github.com/yurbas-art/Vmeste)** — A Flutter prototype for choosing a film together. The project explores group voting and streaming preferences, with a demo mode that runs without Firebase.
 
-- 📚 I'm currently studying computer science and mastering programming with **C** and **Python**
-- 🌱 I'm also starting to explore **JavaScript**, **HTML**, **CSS**, and web development fundamentals
-- 🤖 Participated in a science forum by developing a **voice assistant in Python**
-- 🧪 Completed numerous **lab works in C**, including exam-oriented and advanced practical assignments
-- 🎨 Exploring the world of **3D design** through academic work in **Blender**
-- 🧰 Always learning something new and pushing boundaries of creativity and logic
+## Coursework and creative projects
 
----
+I built [VoiceHelper](https://github.com/yurbas-art/VoiceHelper), a Python voice assistant for a university science forum. I also keep my [C labs](https://github.com/yurbas-art/BKV_labs_C), [Java coursework](https://github.com/yurbas-art/Programming_Java), and [Blender models and renders](https://github.com/yurbas-art/Blender_3D_works) on GitHub.
 
-### 🧩 Currently Working On
+## Contact
 
-- 🧱 Building my personal website to promote development & photography services  
-- 📚 Practicing JavaScript, **HTML**, **CSS**, and DOM manipulation for web projects  
-- 💡 Exploring advanced memory control and struct handling in C  
+I'm open to junior development opportunities and collaborations in web development and test automation.
 
----
-
-### 📂 Featured Projects
-
-- 🔊 **[VoiceHelper](https://github.com/yurbas-art/VoiceHelper)**  
-  Python-based voice assistant created for a university science forum. Uses speech recognition and basic NLP logic.
-
-- 💻 **[BKV_labs_C](https://github.com/yurbas-art/BKV_labs_C)**  
-  Advanced level C programming labs with a focus on data structures, algorithms and optimization tasks.
-
-- 🧮 **[Exam_C](https://github.com/yurbas-art/Exam_C)**  
-  Collection of programming tasks in C — used for exam preparation and logic building.
-
-- 📘 **[Programming_C](https://github.com/yurbas-art/Programming_C)**  
-  Fundamental programming exercises and examples in C for early coursework.
-
-- 🖼️ **[Blender_3D_works](https://github.com/yurbas-art/Blender_3D_works)**  
-  3D modeling tasks and renders created as part of design-oriented university coursework.
-
----
-
-### 🛠️ Technologies & Tools
-
-![C](https://img.shields.io/badge/-C-000?style=flat&logo=c)
-![Python](https://img.shields.io/badge/-Python-000?style=flat&logo=python)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=flat&logo=javascript)
-![HTML](https://img.shields.io/badge/-HTML-000?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/-CSS-000?style=flat&logo=css3)
-![Git](https://img.shields.io/badge/-Git-000?style=flat&logo=git)
-![Blender](https://img.shields.io/badge/-Blender-000?style=flat&logo=blender)
-![Photoshop](https://img.shields.io/badge/-Photoshop-000?style=flat&logo=adobecreativecloud)
-
----
-
-### 📫 Connect with Me
-
-[![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/lenel03)
-[![VK](https://img.shields.io/badge/-VK-4680C2?style=flat&logo=vk&logoColor=white)](https://vk.com/lenel_official)
-
----
-
-### 🤝 Open to Collaborate
-
-If you're looking for a junior developer, voice project contributor, or creative visual support — feel free to reach out!
-
----
-
-⭐️ Thanks for visiting my profile!
+[Telegram](https://t.me/lenel03) · [VK](https://vk.com/lenel_official)
